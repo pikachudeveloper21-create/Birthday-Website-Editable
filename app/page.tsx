@@ -235,7 +235,7 @@ export default function Home() {
 
   const submitPasscode = () => {
     if (digits.length !== 4 || lockRef.current) return;
-    if (digits === "2006") {
+    if (digits === "2026") {
       vibrate([12, 24, 12]);
       playTone(660, 0.12);
       setDigits("");
@@ -413,9 +413,9 @@ export default function Home() {
         return (
           <section className="screen passcode-screen" aria-labelledby="passcode-title">
             <div className="passcode-wrap">
-              <p className="for-archu">For Archu ♡</p>
+              <p className="for-Love">For Love ♡</p>
               <div className="love-card passcode-card">
-                <AnimatedScene asset="passcode" alt="A shy illustrated character welcoming Archu" compact />
+                <AnimatedScene asset="passcode" alt="A shy illustrated character welcoming Love" compact />
                 <h1 id="passcode-title">Enter a passcode</h1>
                 <div className={`passcode-dots ${passcodeError ? "is-error" : ""}`} aria-label={`${digits.length} of 4 digits entered`} aria-live="polite">
                   {[0, 1, 2, 3].map((index) => <span key={index}>{digits[index] ? "●" : ""}</span>)}
@@ -459,7 +459,7 @@ export default function Home() {
         return (
           <section className="screen" aria-labelledby="choice-title">
             <div className="love-card reaction-card">
-              <h1 id="choice-title" className="choice-copy">Archu, I made something special for u,<br />do u want to see?</h1>
+              <h1 id="choice-title" className="choice-copy">Love, I made something special for u,<br />do u want to see?</h1>
               <AnimatedScene asset="choice" alt="An illustrated character waiting beside a computer" />
               <div className="choice-buttons">
                 <button type="button" className="choice-button yes" onClick={() => go("balloons")}>YES</button>
@@ -536,7 +536,7 @@ export default function Home() {
                 <div className="cake-tier top">
                   <span className="icing icing-pink" aria-hidden="true"><i /><i /><i /><i /><i /></span>
                   <span className="cake-rosettes" aria-hidden="true"><i /><i /><i /><i /><i /></span>
-                  <span className="cake-plaque">Archu</span>
+                  <span className="cake-plaque">Love</span>
                 </div>
                 <div className="cake-tier bottom">
                   <span className="icing icing-cream" aria-hidden="true"><i /><i /><i /><i /><i /><i /></span>
@@ -734,12 +734,12 @@ export default function Home() {
                     <img src="/assets/last.gif" alt="An illustrated couple sharing a playful birthday moment" onError={() => setFinalGifFailed(true)} />
                   </picture>
                 ) : (
-                  <div className="final-media-fallback" aria-label="A heart for Archu">♥</div>
+                  <div className="final-media-fallback" aria-label="A heart for Love">♥</div>
                 )}
                 <span aria-hidden="true">♥</span>
               </div>
               <article className="love-card final-letter">
-                <h1 id="final-title">Happy Birthday, Archu</h1>
+                <h1 id="final-title">Happy Birthday, Love</h1>
                 <p>Today is your day to shine and be celebrated. You deserve all the love and happiness of the world. Thank you for being the most amazing girl I have met. I am grateful to have you on my side. You always make me laugh and make my every single day some meaningful. I may have hurt you jani jani and najani najani, but you never mentioned it and stayed by my side. This was a small Gift, for the apology what you have been through due to me and Thank you gift, for what you have given to me.</p>
                 <p className="closing">Happy Birthday to my one and only Cutipie, Pretty, Generous, Heartwarming, Gorgeous, Hot, Naughty and most Precious Girl. 🐰</p>
                 <button type="button" className="primary-button wide-button" onClick={resetJourney}>Back to Start ❤️</button>
@@ -751,7 +751,7 @@ export default function Home() {
   };
 
   return (
-    <main ref={mainRef} className={`app-shell ${exiting ? "is-exiting" : ""}`} tabIndex={-1} aria-label="Birthday gift for Archu" onClickCapture={startMusic}>
+    <main ref={mainRef} className={`app-shell ${exiting ? "is-exiting" : ""}`} tabIndex={-1} aria-label="Birthday gift for Love" onClickCapture={startMusic}>
       <AmbientHearts />
       {/* eslint-disable-next-line jsx-a11y/media-has-caption -- instrumental background music has no spoken content */}
       <audio ref={musicRef} src="/assets/music.mp3" loop preload="metadata" aria-hidden="true" />

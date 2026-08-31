@@ -44,3 +44,6 @@ yarn-error.log*
 /*.jpeg
 /*.mp3
 /*.mp4
+
+# Local Netlify folder
+.netlify
